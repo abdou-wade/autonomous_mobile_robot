@@ -1,0 +1,8 @@
+# Project Roadmap
+
+- Phase 1: Foundations (Simulation, ROS2, Teleoperation)
+- Phase 2: Perception
+- Phase 3: State Estimation (EKF)
+- Phase 4: Motion Planning
+- Phase 5: Control 
+- Phase 6: Full Autonomous Mission
