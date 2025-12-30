@@ -1,0 +1,41 @@
+# System Architecture — Autonomous Mobile Robot
+
+This project implements an end-to-end autonomous mobile robot system
+following a classical robotics autonomy stack.
+
+## Architecture
+
+Sensors → Perception → State Estimation → Planning → Control → Actuation
+
+## Modules
+
+### 1. Sensors
+- RGB Camera
+- IMU
+- Wheel Odometry
+
+### 2. Perception
+- Vision-based obstacle detection
+- Outputs geometric information usable by planning
+
+### 3. State Estimation
+- Extended Kalman Filter (EKF)
+- Sensor fusion: IMU + odometry + vision
+- State vector: position, velocity, orientation
+
+### 4. Motion Planning
+- Global path planning (A*, RRT*)
+- Trajectory generation with kinematic constraints
+
+### 5. Control 
+- State-space modeling
+- Trajectory tracking
+- LQR / MPC controller
+
+### 6. Simulation
+- Physics-based simulation
+- Ground truth for validation
+- Sim-to-real mindset
+
+## Communication
+- ROS2 topics for inter-module communication
